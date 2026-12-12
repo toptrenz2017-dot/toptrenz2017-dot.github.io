@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YIE – Central YouTube Intelligence Engine</title>
+<meta name="description" content="YIE is a private, read-only analytics tool that its operator uses to review the performance of their own YouTube channels.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="index.html">YIE <span>Central YouTube Intelligence Engine</span></a>
+  <nav>
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="data-deletion.html">Data Deletion</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div></header>
+<main><div class="card">
+  <h1>Central YouTube Intelligence Engine (YIE)</h1>
+  <p class="lead">A private, read-only analytics tool that its operator runs on their own computer to understand how their
+  own YouTube channels perform and to plan future documentaries.</p>
+
+  <div class="note"><strong>Not a public service.</strong> YIE has no sign-up and no user accounts, and it is not offered
+  to the public. Only the operator signs in, and only to authorize YouTube channels they own or manage.</div>
+
+  <h2>What YIE does</h2>
+  <div class="grid">
+    <div class="tile"><h3>Reads channel analytics</h3><p>Views, watch time, audience retention, traffic sources and
+      reach reports for the operator's own channels, through the YouTube Analytics and Reporting APIs.</p></div>
+    <div class="tile"><h3>Reads video metadata</h3><p>Video titles, publication dates, durations and public counts,
+      through the YouTube Data API.</p></div>
+    <div class="tile"><h3>Studies public topics</h3><p>Public metadata of a limited, owner-approved list of other public
+      channels, used for topic research.</p></div>
+    <div class="tile"><h3>Produces internal reports</h3><p>A local dashboard and recommendations, seen only by the
+      operator.</p></div>
+  </div>
+
+  <h2>Read-only by design</h2>
+  <p>YIE requests only these two Google OAuth scopes:</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/youtube.readonly</code>: view the YouTube account</li>
+    <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code>: view YouTube Analytics reports</li>
+  </ul>
+  <p>YIE never uploads, edits or deletes videos, thumbnails, playlists or comments, and it requests no permission
+  that would allow it to.</p>
+
+  <h2>Where the data lives</h2>
+  <p>On the operator's own Windows computer, in a local database. YIE has no server and sells no data, and it does
+  not use YouTube data for advertising. The details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <h2>Uses YouTube API Services</h2>
+  <p>YIE uses YouTube API Services. Use of YIE is subject to the
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's processing of data is covered
+  by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+</div></main>
+<footer>
+  <p>© 2026 YIE operator · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> ·
+  <a href="data-deletion.html">Data deletion</a> · <a href="contact.html">Contact</a><br>
+  This site sets no cookies and uses no analytics or tracking.</p>
+</footer>
+</body>
+</html>

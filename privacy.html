@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – YIE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="index.html">YIE <span>Central YouTube Intelligence Engine</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html" aria-current="page">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="data-deletion.html">Data Deletion</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div></header>
+<main><div class="card">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective 12 December 2026 · Applies to the "YIE" OAuth client and to this website</p>
+
+  <h2>1. Who we are and who uses YIE</h2>
+  <p>YIE (Central YouTube Intelligence Engine) is a private analytics tool. Its operator runs it on their own Windows
+  computer to analyse YouTube channels they own or manage. It is not offered to the public: no one else has an
+  account, and only the operator authorizes channels. "We" in this policy means the operator. You can contact us
+  through the <a href="contact.html">Contact page</a>.</p>
+
+  <h2>2. YouTube API Services</h2>
+  <p>YIE uses YouTube API Services: the YouTube Data API v3, the YouTube Analytics API and the YouTube Reporting API.
+  By using YIE you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+  Google processes data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>3. Permissions requested</h2>
+  <p>YIE requests only two read-only scopes, for each channel the operator authorizes one at a time:</p>
+  <table>
+    <thead><tr><th>Scope</th><th>Used for</th></tr></thead>
+    <tbody>
+      <tr><td><code>youtube.readonly</code></td><td>Confirming the identity of the authorized channel; listing its
+        videos and reading their metadata.</td></tr>
+      <tr><td><code>yt-analytics.readonly</code></td><td>Reading channel and video analytics (YouTube Analytics API)
+        and reach reports (YouTube Reporting API).</td></tr>
+    </tbody>
+  </table>
+  <p>YIE never uploads, edits or deletes anything on YouTube, never reads or writes comments, and requests no write
+  permission.</p>
+
+  <h2>4. Information YIE accesses</h2>
+  <ul>
+    <li><strong>Channel identity:</strong> the channel ID, used to confirm that the authorized channel is the expected one.</li>
+    <li><strong>Video metadata:</strong> title, publication time, duration, privacy status and public view counts.</li>
+    <li><strong>Analytics of the authorized channels:</strong> views, engaged views, watch time, average view duration
+      and percentage viewed, subscribers gained and lost, traffic source types and audience retention curves. These
+      are aggregate channel and video statistics; YouTube does not provide identities of individual viewers through
+      these APIs, and YIE does not request them.</li>
+    <li><strong>Reach reports</strong> (YouTube Reporting API): thumbnail impressions and impressions click-through
+      rate as reported by YouTube.</li>
+    <li><strong>Public data of other channels:</strong> for topic research, the public metadata (titles, publication
+      dates, durations and public counts) of a small list of public channels approved by the operator.</li>
+  </ul>
+  <p>YIE does not access email addresses, contacts, private messages, payment information or Google account data
+  other than the YouTube data above.</p>
+
+  <h2>5. How the information is used</h2>
+  <p>Only to show the operator how their own videos perform and to produce internal recommendations for future content.
+  YIE does not use YouTube data for advertising, does not sell it, and does not use it to build profiles of
+  individuals. YIE does not calculate derived metrics from YouTube API data (for example, calculated click-through
+  rates). The one exception is that reported impressions of a single channel may be totalled over 7-day or 28-day
+  periods.</p>
+
+  <h2>6. Storage and protection</h2>
+  <ul>
+    <li>Data is stored locally on the operator's computer, in a SQLite database and in generated report files.
+      YIE has no server, and it does not keep the data in any cloud database.</li>
+    <li>OAuth tokens are encrypted with Windows Data Protection (DPAPI, current-user scope). They are never written in
+      plain text and are never printed or logged.</li>
+    <li>Every request YIE makes to a Google API is recorded in a local log, without credentials.</li>
+  </ul>
+
+  <h2>7. Sharing</h2>
+  <p>YIE sends data only to Google's API endpoints. We do not sell, rent or transfer YouTube data to advertisers,
+  data brokers or other third parties.</p>
+  <div class="note"><strong>Service provider disclosure.</strong> The operator uses an AI assistant (Anthropic's Claude)
+  on the same computer to run and maintain YIE. When the assistant runs YIE commands, the output, which can include the
+  channel statistics described above, is processed by Anthropic to provide that assistance to the operator. It is not
+  used to advertise or to sell data.</div>
+
+  <h2>8. Google API Services User Data Policy</h2>
+  <p>YIE's use and transfer of information received from Google APIs will adhere to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+  including the Limited Use requirements. In practice, that means:</p>
+  <ul>
+    <li>the data is used only for the analytics feature described above, for the operator's own channels;</li>
+    <li>it is not transferred to anyone except as described in section 7, or as required by law;</li>
+    <li>it is not used for advertising;</li>
+    <li>it is not used to train generalized artificial-intelligence models.</li>
+  </ul>
+
+  <h2>9. Retention</h2>
+  <table>
+    <thead><tr><th>Data</th><th>How long it is kept</th></tr></thead>
+    <tbody>
+      <tr><td>Analytics and reach data of authorized channels</td><td>As long as needed for the operator's analysis.
+        Every 30 days YIE re-confirms the authorization and checks that stored videos still exist; data of deleted
+        videos is removed.</td></tr>
+      <tr><td>Public data of other channels</td><td>Refreshed or deleted within 30 days.</td></tr>
+      <tr><td>Cached API responses</td><td>At most 30 days. Removed immediately when an authorization ends.</td></tr>
+      <tr><td>Local backups</td><td>At most 30 days. Every deletion is also applied to existing backups.</td></tr>
+      <tr><td>After access is revoked</td><td>The channel's authorized data is deleted within 7 days.</td></tr>
+      <tr><td>After an authorization lapses (for example, the token expired)</td><td>Access is blocked at once. The data
+        is deleted within 30 days unless the same channel is authorized again.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>10. Revoking access</h2>
+  <p>You can remove YIE's access at any time in your Google Account at
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>: find "YIE" and choose
+  <em>Remove access</em>. YIE detects the removal the next time it uses the token, or at its 30-day check, and then
+  deletes that channel's authorized data within 7 days. The operator can also revoke a channel from within YIE, which
+  destroys the stored token and revokes it at Google. To request deletion directly, see
+  <a href="data-deletion.html">Data Deletion</a>.</p>
+
+  <h2>11. This website</h2>
+  <p>This website is static and is hosted on GitHub Pages. It has no forms, sets no cookies, and uses no analytics,
+  advertising or tracking scripts. GitHub, as the host, may process technical data such as visitors' IP addresses under
+  the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
+  Privacy Statement</a>.</p>
+
+  <h2>12. Children</h2>
+  <p>YIE is not directed to children and does not knowingly collect personal information from children.</p>
+
+  <h2>13. Changes</h2>
+  <p>If what YIE accesses, how it uses the data or how long it keeps it changes, this policy is updated and its
+  effective date changes.</p>
+</div></main>
+<footer>
+  <p>© 2026 YIE operator · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> ·
+  <a href="data-deletion.html">Data deletion</a> · <a href="contact.html">Contact</a></p>
+</footer>
+</body>
+</html>
